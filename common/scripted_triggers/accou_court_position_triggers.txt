@@ -97,7 +97,7 @@ accou_can_be_antiquarian_trigger = {
 
 accou_can_be_travel_leader_trigger = {
 	is_capable_adult = yes
-	is_landed = no
+	is_ruler = no
 	is_clergy = no
 	NOT = { is_spouse_of = $LIEGE$ }
 	NOT = { has_variable = gone_adventuring }
@@ -153,7 +153,6 @@ accou_can_be_master_of_hunt_trigger = {
 		has_trait = infirm
 	}
 	can_be_combatant_based_on_gender_trigger = { ARMY_OWNER = $LIEGE$ }
-	#Unop
 	NOT = {
 		culture = { has_cultural_parameter = cannot_hunt }
 	}

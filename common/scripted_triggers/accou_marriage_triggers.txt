@@ -181,7 +181,8 @@ accou_is_valid_marriage_recipient_vanilla_trigger = {
 		}
 	}
 
-	# Allow merchants to marry only other merchants, within their court, or with requested patron courtiers
+	# Allow merchants to marry only other merchants, within their court, with requested patron courtiers,
+	# or with courtiers of a suzerain that supports their marriages
 	trigger_if = {
 		limit = {
 			$ACTOR$ = {
@@ -196,6 +197,10 @@ accou_is_valid_marriage_recipient_vanilla_trigger = {
 					name = patron_marriage
 					target = prev
 				}
+			}
+			$ACTOR$ = {
+				suzerain ?= prev
+				subject_contract_has_flag = marriage_supported
 			}
 		}
 	}
