@@ -153,9 +153,7 @@ accou_can_be_master_of_hunt_trigger = {
 		has_trait = infirm
 	}
 	can_be_combatant_based_on_gender_trigger = { ARMY_OWNER = $LIEGE$ }
-	NOT = {
-		culture = { has_cultural_parameter = cannot_hunt }
-	}
+	allowed_to_hunt_trigger = yes
 }
 
 accou_can_be_royal_architect_trigger = {
