@@ -1402,7 +1402,7 @@ accou_quick_marriage_ai_accept_modifier_value = {
 	# Having already organized a good Grand Wedding
 	if = {
 		limit = {
-			scope:recipient = {
+			scope:actor = { #Unop The bonus is for the host's proposals
 				has_character_modifier = gwedding_magnificent_host_modifier
 			}
 		}
